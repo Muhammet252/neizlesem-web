@@ -672,3 +672,80 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ======================================
+   HESAP SİLME SAYFASI
+====================================== */
+
+#page-delete .info-card {
+  margin-top: 25px;
+  padding: 30px;
+  border-left: 3px solid var(--red);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(229, 9, 20, 0.045),
+      transparent 65%
+    ),
+    var(--surface);
+}
+
+#page-delete .info-card h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 21px;
+}
+
+#page-delete .info-card ol,
+#page-delete .info-card ul {
+  padding-left: 23px;
+  margin: 18px 0;
+}
+
+#page-delete .info-card li {
+  padding-left: 5px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+#page-delete .info-card li::marker {
+  color: var(--red);
+  font-weight: 800;
+}
+
+#page-delete .info-card .btn {
+  margin-top: 8px;
+  max-width: 100%;
+  text-align: center;
+  white-space: normal;
+}
+
+#page-delete .info-card strong {
+  color: var(--white);
+  overflow-wrap: anywhere;
+}
+
+#page-delete .info-card:last-child {
+  margin-bottom: 15px;
+}
+
+/* MOBİL HESAP SİLME SAYFASI */
+
+@media (max-width: 600px) {
+  #page-delete .info-card {
+    padding: 22px 18px;
+    margin-top: 20px;
+  }
+
+  #page-delete .info-card h2 {
+    font-size: 19px;
+  }
+
+  #page-delete .info-card .btn {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 11px;
+  }
+}

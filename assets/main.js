@@ -17,6 +17,17 @@ const menuToggle = document.querySelector(".menu-toggle");
 const navigation = document.querySelector(".nav");
 
 
+// İZİN VERİLEN SAYFALAR
+const allowedPages = [
+  "home",
+  "about",
+  "privacy",
+  "terms",
+  "delete",
+  "contact"
+];
+
+
 // MOBİL MENÜYÜ KAPAT
 function closeMobileMenu() {
   if (!menuToggle || !navigation) return;
@@ -30,7 +41,6 @@ function closeMobileMenu() {
 
 // SAYFA GÖSTER
 function showPage(pageName) {
-  const allowedPages = ["home", "about", "privacy", "terms", "contact"];
 
   if (!allowedPages.includes(pageName)) {
     pageName = "home";
@@ -69,7 +79,9 @@ function showPage(pageName) {
 
 // MENÜ VE SAYFA LİNKLERİ
 pageLinks.forEach((link) => {
+
   link.addEventListener("click", (event) => {
+
     event.preventDefault();
 
     const pageName = link.dataset.page;
@@ -87,15 +99,20 @@ pageLinks.forEach((link) => {
     }
 
     showPage(pageName);
+
   });
+
 });
 
 
 // TARAYICI GERİ / İLERİ TUŞLARI
 function readPageFromHash() {
-  const pageName = window.location.hash.replace("#", "") || "home";
+
+  const pageName =
+    window.location.hash.replace("#", "") || "home";
 
   showPage(pageName);
+
 }
 
 window.addEventListener("popstate", readPageFromHash);
@@ -103,33 +120,42 @@ window.addEventListener("popstate", readPageFromHash);
 
 // MOBİL MENÜ AÇMA / KAPATMA
 if (menuToggle && navigation) {
+
   menuToggle.addEventListener("click", () => {
+
     const isOpen = navigation.classList.toggle("open");
 
     menuToggle.setAttribute("aria-expanded", String(isOpen));
+
     menuToggle.setAttribute(
       "aria-label",
       isOpen ? "Menüyü kapat" : "Menüyü aç"
     );
 
     menuToggle.textContent = isOpen ? "×" : "☰";
+
   });
+
 }
 
 
 // ESC TUŞUYLA MOBİL MENÜYÜ KAPAT
 document.addEventListener("keydown", (event) => {
+
   if (event.key === "Escape") {
     closeMobileMenu();
   }
+
 });
 
 
 // EKRAN BOYUTU DEĞİŞİNCE MOBİL MENÜYÜ KAPAT
 window.addEventListener("resize", () => {
+
   if (window.innerWidth > 760) {
     closeMobileMenu();
   }
+
 });
 
 
@@ -139,5 +165,7 @@ readPageFromHash();
 
 // SAYFA YÜKLENDİ
 window.addEventListener("load", () => {
+
   document.body.classList.add("loaded");
+
 });

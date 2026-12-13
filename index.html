@@ -14,12 +14,10 @@
 
   <meta name="theme-color" content="#090909">
 
-  <!-- TARAYICI SEKME LOGOSU -->
   <link rel="icon" type="image/png" href="./assets/neizlesemicon.png?v=3">
   <link rel="shortcut icon" type="image/png" href="./assets/neizlesemicon.png?v=3">
   <link rel="apple-touch-icon" href="./assets/neizlesemicon.png?v=3">
 
-  <!-- FONTLAR -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -27,7 +25,6 @@
     rel="stylesheet"
   >
 
-  <!-- CSS -->
   <link rel="stylesheet" href="./assets/style.css?v=3">
 </head>
 
@@ -38,7 +35,6 @@
     <div class="container header-container">
 
       <a href="#home" class="logo" data-page="home" aria-label="NE İZLESEM ana sayfa">
-
         <img
           src="./assets/neizlesemicon.png"
           alt="NE İZLESEM logosu"
@@ -46,7 +42,6 @@
           width="48"
           height="48"
         >
-
         <span>NE İZLESEM<span class="logo-question">?</span></span>
       </a>
 
@@ -64,12 +59,12 @@
         <a href="#about" data-page="about">Uygulama Hakkında</a>
         <a href="#privacy" data-page="privacy">Gizlilik Politikası</a>
         <a href="#terms" data-page="terms">Kullanım Koşulları</a>
+        <a href="#delete" data-page="delete">Hesap Silme</a>
         <a href="#contact" data-page="contact">İletişim</a>
       </nav>
 
     </div>
   </header>
-
 
   <main>
 
@@ -102,7 +97,6 @@
 
         </div>
       </section>
-
 
       <!-- ÖZELLİKLER -->
       <section class="section">
@@ -154,7 +148,6 @@
         </div>
       </section>
 
-
       <!-- ALT ÇAĞRI -->
       <section class="cta-section">
         <div class="container cta">
@@ -173,7 +166,6 @@
       </section>
 
     </section>
-
 
     <!-- UYGULAMA HAKKINDA -->
     <section id="page-about" class="page-section inner-page">
@@ -207,7 +199,6 @@
 
       </div>
     </section>
-
 
     <!-- GİZLİLİK POLİTİKASI -->
     <section id="page-privacy" class="page-section inner-page">
@@ -258,11 +249,27 @@
         <h2>6. Kullanıcı Hakları</h2>
         <p>
           Kullanıcılar, yürürlükteki mevzuat kapsamında kişisel verileriyle
-          ilgili haklarını kullanabilir. Veri talepleri için uygulamanın
-          resmi destek iletişim adresi kullanılmalıdır.
+          ilgili haklarını kullanabilir. Veri talepleri için resmi destek
+          iletişim adresi kullanılabilir.
         </p>
 
-        <h2>7. Politika Değişiklikleri</h2>
+        <h2>7. Hesap ve Verilerin Silinmesi</h2>
+        <p>
+          Kullanıcılar hesaplarını NE İZLESEM? uygulamasındaki Profilim
+          bölümünden kalıcı olarak silebilir. Uygulamaya erişemeyen
+          kullanıcılar, hesap silme taleplerini
+          arc.interactive.support@gmail.com adresine iletebilir.
+        </p>
+
+        <p>
+          Hesap silme işlemiyle Firebase Authentication hesabı ve
+          uygulamadaki users ile userPrivate profil belgeleri silinir.
+          Diğer kayıtlar, varsa, ayrıca değerlendirilir. Yasal saklama
+          yükümlülükleri kapsamındaki veriler ilgili mevzuata uygun
+          şekilde muhafaza edilebilir.
+        </p>
+
+        <h2>8. Politika Değişiklikleri</h2>
         <p>
           Bu politika gerekli görüldüğünde güncellenebilir. Güncel metin
           bu internet sayfasında yayımlanır.
@@ -270,7 +277,6 @@
 
       </div>
     </section>
-
 
     <!-- KULLANIM KOŞULLARI -->
     <section id="page-terms" class="page-section inner-page">
@@ -322,6 +328,114 @@
       </div>
     </section>
 
+    <!-- HESAP SİLME -->
+    <section id="page-delete" class="page-section inner-page">
+      <div class="container">
+
+        <span class="eyebrow">HESAP VE VERİ YÖNETİMİ</span>
+
+        <h1>Hesap Silme Talebi</h1>
+
+        <p>
+          NE İZLESEM? hesabınızı istediğiniz zaman silebilirsiniz.
+          Hesabınızı uygulama içerisinden silebilir veya uygulamaya
+          erişemediğiniz durumlarda e-posta üzerinden silme talebi
+          oluşturabilirsiniz.
+        </p>
+
+        <div class="info-card">
+          <h2>1. Uygulama Üzerinden Hesap Silme</h2>
+
+          <p>
+            Hesabınızı doğrudan NE İZLESEM? mobil uygulaması üzerinden
+            kalıcı olarak silebilirsiniz.
+          </p>
+
+          <ol>
+            <li>NE İZLESEM? uygulamasını açın.</li>
+            <li>Hesabınıza giriş yapın.</li>
+            <li>Profilim bölümüne gidin.</li>
+            <li>Hesabımı Kalıcı Olarak Sil seçeneğine dokunun.</li>
+            <li>Mevcut şifrenizle kimliğinizi doğrulayın.</li>
+            <li>Hesap silme işlemini onaylayın.</li>
+          </ol>
+
+          <p>
+            İşlem tamamlandığında Firebase Authentication hesabınız ve
+            uygulamada bu hesaba bağlı users ve userPrivate profil
+            belgeleriniz silinir.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h2>2. Uygulamaya Erişemiyorsanız</h2>
+
+          <p>
+            Uygulamaya erişiminiz yoksa hesap silme talebinizi destek
+            e-posta adresimize gönderebilirsiniz.
+          </p>
+
+          <p>
+            E-posta: <strong>arc.interactive.support@gmail.com</strong>
+          </p>
+
+          <p>
+            Talebinizde NE İZLESEM? hesabınıza kayıtlı e-posta adresini
+            belirtin. Hesabın size ait olduğunu doğrulamak için ek bilgi
+            istenebilir.
+          </p>
+
+          <a
+            class="btn btn-primary"
+            href="mailto:arc.interactive.support@gmail.com?subject=NE%20IZLESEM%20Hesap%20Silme%20Talebi&body=Merhaba%2C%0A%0ANE%20IZLESEM%20hesabimin%20kalici%20olarak%20silinmesini%20talep%20ediyorum.%0A%0AHesabima%20kayitli%20e-posta%20adresi%3A%20%0A%0ATesekkurler."
+          >
+            HESAP SİLME TALEBİ GÖNDER
+          </a>
+        </div>
+
+        <div class="info-card">
+          <h2>3. Silinen Veriler</h2>
+
+          <p>
+            Uygulama içindeki hesap silme işlemi aşağıdaki verileri siler:
+          </p>
+
+          <ul>
+            <li>Firebase Authentication kullanıcı hesabı</li>
+            <li>Kullanıcı profil bilgileri ve kullanıcı adı</li>
+            <li>userPrivate belgesinde bulunan özel hesap bilgileri</li>
+            <li>Profil belgesinde saklanan favori ve izlenen film listeleri</li>
+          </ul>
+
+          <p>
+            Kullanıcı yorumları gibi ayrı koleksiyonlarda tutulan kayıtlar
+            bu uygulama içi silme işlemiyle otomatik olarak silinmez.
+            Bunların silinmesini de talep etmek için destek e-posta
+            adresimizle iletişime geçebilirsiniz.
+          </p>
+
+          <p>
+            Yasal yükümlülükler nedeniyle saklanması gereken veriler,
+            ilgili mevzuata uygun şekilde muhafaza edilebilir.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h2>4. İletişim</h2>
+
+          <p>
+            Hesap silme ve kişisel verilerinizle ilgili sorularınız için
+            bizimle iletişime geçebilirsiniz.
+          </p>
+
+          <p>
+            <strong>ARC INTERACTIVE</strong><br>
+            arc.interactive.support@gmail.com
+          </p>
+        </div>
+
+      </div>
+    </section>
 
     <!-- İLETİŞİM -->
     <section id="page-contact" class="page-section inner-page">
@@ -339,14 +453,17 @@
         <div class="contact-card">
           <h2>ARC INTERACTIVE</h2>
           <p>NE İZLESEM? uygulama destek ekibi.</p>
-          <p>Destek e-posta adresi eklenecek.</p>
+          <p>
+            <a href="mailto:arc.interactive.support@gmail.com">
+              arc.interactive.support@gmail.com
+            </a>
+          </p>
         </div>
 
       </div>
     </section>
 
   </main>
-
 
   <!-- ALT MENÜ -->
   <footer class="footer">
@@ -373,14 +490,13 @@
       <div class="footer-links">
         <a href="#privacy" data-page="privacy">Gizlilik</a>
         <a href="#terms" data-page="terms">Kullanım Koşulları</a>
+        <a href="#delete" data-page="delete">Hesap Silme</a>
         <a href="#contact" data-page="contact">İletişim</a>
       </div>
 
     </div>
   </footer>
 
-
-  <!-- JAVASCRIPT -->
   <script src="./assets/main.js?v=3"></script>
 
 </body>
